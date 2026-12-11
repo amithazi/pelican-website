@@ -6,6 +6,7 @@ Order: 2
 
 ## [Preprints](http://arxiv.org/a/hazi_a_1)
 
+- B. Elias and A. Hazi. Matrix recursion for exotic realizations. [`arXiv: 2612.14064`](https://arxiv.org/abs/2612.14064).
 - A. Hazi. Some remarks on realizations defining diagrammatic Hecke categories. [`arXiv:2608.02187`](https://arxiv.org/abs/2608.02187).
 - C. Bowman, M. De Visscher, A. Hazi, and C. Stroppel. Quiver presentations and isomorphisms of Hecke categories and Khovanov arc algebras. [`arXiv:2309.13695`](https://arxiv.org/abs/2309.13695).
 
